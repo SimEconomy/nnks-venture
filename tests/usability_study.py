@@ -1,0 +1,2 @@
+# Implement new units for usability testing, focusing on real-time data collection methods.
+# This includes features like heatmap tracking and user interaction timing analysis to identify UX bottlenecks.
