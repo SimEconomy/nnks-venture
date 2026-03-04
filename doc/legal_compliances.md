@@ -1,0 +1,1 @@
+# Privacy Compliance Initiative\n\nThe objective of this initiative is to ensure NNK's Venture is compliant with international data protection laws such as GDPR, CCPA, DPA etc. for a global audience. This involves collaborating closely with legal experts and continuously tracking legislative updates.
